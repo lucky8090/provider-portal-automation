@@ -1,0 +1,38 @@
+{
+    "registration_data": {
+        "first_name": "John",
+        "last_name": "Doe",
+        "tin": "363261413",
+        "phone": "(789) 456-1234",
+        "member_id": "684434742",
+        "member_dob": "1976-06-08",
+        "date_of_service": "2026-03-06"
+    },
+    "contact_us_valid_data": {
+        "name": "QA Automation Bot",
+        "tin": "363261413",
+        "phone": "(789) 456-1234"
+    },
+    "contact_us_steps": [
+        {
+            "step_id": "CU-Step3",
+            "step_name": "Step 3 - Personal Details (Verify)",
+            "description_text": "This is test message from pisteyo team. Please ignore this message. Ref: REG-STEP3",
+            "has_name_field": true,
+            "has_tin_field": true,
+            "has_phone_field": true,
+            "contact_us_nth": 1,
+            "submit_nth": 1
+        },
+        {
+            "step_id": "CU-Step4",
+            "step_name": "Step 4 - EOB Claim Verification (Verify)",
+            "description_text": "This is test message from pisteyo team. Please ignore this message. Ref: REG-STEP4",
+            "has_name_field": false,
+            "has_tin_field": false,
+            "has_phone_field": false,
+            "contact_us_nth": 1,
+            "submit_nth": 2
+        }
+    ]
+}

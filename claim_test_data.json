@@ -1,0 +1,48 @@
+[
+    {
+        "test_id": "TC01",
+        "description": "Leave all fields empty and click submit - validation messages should appear",
+        "member_id": "",
+        "member_dob": "",
+        "action": "check_status",
+        "expected_type": "validation",
+        "expected_texts": ["required", "Member ID", "Date of Birth"]
+    },
+    {
+        "test_id": "TC02",
+        "description": "Enter wrong member ID with valid DOB - no matching claim or error message",
+        "member_id": "999999999",
+        "member_dob": "1976-06-08",
+        "action": "check_status",
+        "expected_type": "no_results",
+        "expected_texts": ["No claims were found for the information provided", "no claims", "not found"]
+    },
+    {
+        "test_id": "TC03",
+        "description": "Enter valid member ID but wrong date of service - no matching claim or error message",
+        "member_id": "684434742",
+        "member_dob": "2020-01-01",
+        "action": "check_status",
+        "expected_type": "no_results",
+        "expected_texts": ["No claims were found for the information provided", "no claims", "not found"]
+    },
+    {
+        "test_id": "TC04",
+        "description": "Click Go Back from claim status form - should return to dashboard",
+        "member_id": "",
+        "member_dob": "",
+        "action": "go_back_to_dashboard",
+        "expected_type": "go_back",
+        "expected_texts": ["dashboard", "Claim Status", "Member Eligibility"]
+    },
+    {
+        "test_id": "TC05",
+        "description": "Happy path - valid member ID and DOB - claim details should appear",
+        "member_id": "684434742",
+        "member_dob": "1976-06-08",
+        "action": "check_status",
+        "expected_type": "has_results",
+        "expected_texts": ["Here are the claims we found"],
+        "not_expected_texts": ["No claims were found"]
+    }
+]

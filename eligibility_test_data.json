@@ -1,0 +1,57 @@
+[
+    {
+        "test_id": "TC01",
+        "description": "Happy path - valid member ID and DOB - eligibility details should appear",
+        "member_id": "684434742",
+        "member_dob": "1976-06-08",
+        "action": "check_eligibility",
+        "expected_type": "has_results",
+        "expected_texts": ["Member Eligibility & Coverage"],
+        "not_expected_texts": ["No claims were found"]
+    },
+    {
+        "test_id": "TC02",
+        "description": "Wrong member ID and wrong DOB - error or no results message",
+        "member_id": "999999999",
+        "member_dob": "2000-01-01",
+        "action": "check_eligibility",
+        "expected_type": "no_results",
+        "expected_texts": ["No claims were found", "not found", "no results", "error", "unable"]
+    },
+    {
+        "test_id": "TC03",
+        "description": "Leave all fields empty and click submit - validation messages should appear",
+        "member_id": "",
+        "member_dob": "",
+        "action": "check_eligibility",
+        "expected_type": "validation",
+        "expected_texts": ["Member ID is required", "Date of Birth is required"]
+    },
+    {
+        "test_id": "TC04",
+        "description": "Click Go Back from eligibility form - should return to dashboard",
+        "member_id": "",
+        "member_dob": "",
+        "action": "go_back_to_dashboard",
+        "expected_type": "go_back",
+        "expected_texts": ["What would you like to do", "dashboard", "Claim Status", "Member Eligibility"]
+    },
+    {
+        "test_id": "TC05",
+        "description": "Submit valid data, click New Search on results page - should return to form",
+        "member_id": "684434742",
+        "member_dob": "1976-06-08",
+        "action": "submit_then_new_search",
+        "expected_type": "has_results",
+        "expected_texts": ["Member ID", "Check Eligibility"]
+    },
+    {
+        "test_id": "TC06",
+        "description": "Submit valid data, click Back to Dashboard on results page - should return to dashboard",
+        "member_id": "684434742",
+        "member_dob": "1976-06-08",
+        "action": "submit_then_back_to_dashboard",
+        "expected_type": "has_results",
+        "expected_texts": ["What would you like to do", "dashboard", "Claim Status", "Member Eligibility"]
+    }
+]

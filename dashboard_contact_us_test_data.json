@@ -1,0 +1,32 @@
+[
+    {
+        "test_id": "TC01",
+        "description": "Empty submit - click Submit without filling anything - validation errors should appear",
+        "topic": "",
+        "claim_number": "",
+        "subject": "",
+        "message": "",
+        "expected_type": "validation",
+        "expected_texts": ["required", "topic", "subject", "description", "please"]
+    },
+    {
+        "test_id": "TC02",
+        "description": "Select topic Claims - fill Claim Number, Subject, Description - success message",
+        "topic": "Claims",
+        "claim_number": "AUTO-TEST-000",
+        "subject": "[AUTO-TEST] Ignore - Contact Query",
+        "message": "This is test message from pisteyo team. Please ignore this message. Ref: DASH-CONTACT",
+        "expected_type": "success",
+        "expected_texts": ["Thanks for reaching out"]
+    },
+    {
+        "test_id": "TC03",
+        "description": "Select topic Appeals - fill Subject, Description - success message (no Claim Number)",
+        "topic": "Appeals",
+        "claim_number": "",
+        "subject": "[AUTO-TEST] Ignore - Contact Query",
+        "message": "This is test message from pisteyo team. Please ignore this message. Ref: DASH-CONTACT",
+        "expected_type": "success",
+        "expected_texts": ["Thanks for reaching out"]
+    }
+]

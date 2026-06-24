@@ -1,0 +1,71 @@
+{
+    "registration_data": {
+        "first_name": "John",
+        "last_name": "Doe",
+        "tin": "363261413",
+        "phone": "(789) 456-1234",
+        "member_id": "684434742",
+        "member_dob": "1976-06-08",
+        "date_of_service": "2026-03-06"
+    },
+    "contact_us_valid_data": {
+        "name": "QA Automation Bot",
+        "email": "bhanu@pisteyo.com",
+        "tin": "363261413",
+        "phone": "(789) 456-1234"
+    },
+    "contact_us_steps": [
+        {
+            "step_id": "CU-Step1B",
+            "step_name": "Step 1B - OTP Verification",
+            "description_text": "This is test message from pisteyo team. Please ignore this message. Ref: REG-STEP1B",
+            "has_info_gate": true,
+            "has_name_field": true,
+            "has_email_field": false,
+            "has_tin_field": true,
+            "has_phone_field": true,
+            "topic": "Verification Code",
+            "topic_exact": true,
+            "use_nth_submit": false
+        },
+        {
+            "step_id": "CU-Step2",
+            "step_name": "Step 2 - Terms and Conditions",
+            "description_text": "This is test message from pisteyo team. Please ignore this message. Ref: REG-STEP2",
+            "has_info_gate": false,
+            "has_name_field": true,
+            "has_email_field": false,
+            "has_tin_field": true,
+            "has_phone_field": true,
+            "topic": "Locked or Blocked profile",
+            "topic_exact": false,
+            "use_nth_submit": false
+        },
+        {
+            "step_id": "CU-Step3",
+            "step_name": "Step 3 - Personal Details",
+            "description_text": "This is test message from pisteyo team. Please ignore this message. Ref: REG-STEP3",
+            "has_info_gate": false,
+            "has_name_field": true,
+            "has_email_field": false,
+            "has_tin_field": true,
+            "has_phone_field": true,
+            "topic": "TIN does not match",
+            "topic_exact": false,
+            "use_nth_submit": false
+        },
+        {
+            "step_id": "CU-Step4",
+            "step_name": "Step 4 - EOB Claim Verification",
+            "description_text": "This is test message from pisteyo team. Please ignore this message. Ref: REG-STEP4",
+            "has_info_gate": false,
+            "has_name_field": false,
+            "has_email_field": false,
+            "has_tin_field": false,
+            "has_phone_field": false,
+            "topic": "Claim Details do not match",
+            "topic_exact": false,
+            "use_nth_submit": true
+        }
+    ]
+}

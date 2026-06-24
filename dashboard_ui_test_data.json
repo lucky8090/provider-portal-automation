@@ -1,0 +1,69 @@
+{
+    "test_cases": [
+        {
+            "test_id": "TC01",
+            "description": "Welcome message contains 'Welcome back,' followed by a valid name",
+            "category": "welcome"
+        },
+        {
+            "test_id": "TC02",
+            "description": "Provider name is visible below welcome message (not empty/null/undefined)",
+            "category": "welcome"
+        },
+        {
+            "test_id": "TC03",
+            "description": "Last login info - 'Last login:' text is visible with a date/time value",
+            "category": "welcome"
+        },
+        {
+            "test_id": "TC04",
+            "description": "Sign Out button is visible in header",
+            "category": "header"
+        },
+        {
+            "test_id": "TC05",
+            "description": "User email in header matches a valid email format (contains @)",
+            "category": "header"
+        },
+        {
+            "test_id": "TC06",
+            "description": "Email in header matches the expected login email from test data",
+            "category": "header"
+        },
+        {
+            "test_id": "TC07",
+            "description": "Detego Health logo is visible and clickable in header",
+            "category": "header"
+        },
+        {
+            "test_id": "TC08",
+            "description": "Claim Status card with 'Check Claim Status' button is visible",
+            "category": "cards"
+        },
+        {
+            "test_id": "TC09",
+            "description": "Member Eligibility card with 'Check Eligibility' button is visible",
+            "category": "cards"
+        },
+        {
+            "test_id": "TC10",
+            "description": "Footer has copyright 2026 Detego Health text",
+            "category": "footer"
+        },
+        {
+            "test_id": "TC11",
+            "description": "Privacy Policy link visible in footer",
+            "category": "footer"
+        },
+        {
+            "test_id": "TC12",
+            "description": "Terms of Use link visible in footer",
+            "category": "footer"
+        },
+        {
+            "test_id": "TC13",
+            "description": "Contact Us button visible on dashboard",
+            "category": "footer"
+        }
+    ]
+}

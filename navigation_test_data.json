@@ -1,0 +1,44 @@
+[
+    {
+        "test_id": "TC01",
+        "description": "From dashboard, click Detego Health logo - should stay on dashboard",
+        "action": "click_logo",
+        "navigate_to": "",
+        "expected_texts": ["What would you like to do", "Claim Status", "Member Eligibility"],
+        "expected_url_contains": "dashboard"
+    },
+    {
+        "test_id": "TC02",
+        "description": "Navigate to Claim Status, click logo - should return to dashboard",
+        "action": "navigate_then_click_logo",
+        "navigate_to": "Claim Status Look up the",
+        "expected_texts": ["What would you like to do", "Claim Status", "Member Eligibility"],
+        "expected_url_contains": "dashboard"
+    },
+    {
+        "test_id": "TC03",
+        "description": "Navigate to Member Eligibility, click logo - should return to dashboard",
+        "action": "navigate_then_click_logo",
+        "navigate_to": "Member Eligibility Verify a",
+        "expected_texts": ["What would you like to do", "Claim Status", "Member Eligibility"],
+        "expected_url_contains": "dashboard"
+    },
+    {
+        "test_id": "TC04",
+        "description": "Click Privacy Policy link, then Back to Dashboard - should return to dashboard",
+        "action": "click_link_then_back",
+        "link_name": "Privacy Policy",
+        "expected_heading": "Privacy Policy",
+        "expected_texts": ["What would you like to do", "Claim Status", "Member Eligibility"],
+        "expected_url_contains": "dashboard"
+    },
+    {
+        "test_id": "TC05",
+        "description": "Click Terms of Use link, then Back to Dashboard - should return to dashboard",
+        "action": "click_link_then_back",
+        "link_name": "Terms of Use",
+        "expected_heading": "Terms of Use",
+        "expected_texts": ["What would you like to do", "Claim Status", "Member Eligibility"],
+        "expected_url_contains": "dashboard"
+    }
+]
